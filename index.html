@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إكلــير كافيه | الموقع الرسمي</title>
+    <link rel="stylesheet" href="index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+<!-- <header class="main-header">
+    <div class="nav-container">
+        <div class="nav-menu">
+            <a href="#">القائمة</a>
+            <a href="#">من نحن</a>
+            <a href="#">العروض</a>
+        </div>
+
+        <div class="logo-center">
+            <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle">
+                    <img src="../media/logo.png" alt="Icon" >
+                </div>
+                <span class="logo-word">ـير</span>
+            </div>
+        </div>
+
+        <div class="nav-menu">
+            <a href="#"> الباقات</a>
+            <a href="#">اتصل بنا</a>
+            <a href="#">الحجوزات</a>
+        </div>
+    </div>
+</header> -->
+
+<header class="main-header">
+    <div class="nav-container">
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-menu" id="nav-links">
+            <!-- <div class="mobile-logo-inside">
+                <img src="../media/logo.png" alt="Logo">
+            </div> -->
+
+            <a href="../pages/menue.html">القائمة</a>
+            <a href="../pages/about.html">من نحن</a>
+            <a href="#our-specila">العروض</a>
+
+           <!-- <div class="logo-center" >
+               <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle">
+                    <img src="../media/logo.png" alt="Icon">
+                </div>
+                <span class="logo-word">ـير</span>
+                </div>
+            </div> -->
+
+            <a href="../pages/Subscriptions.html" class="mobile-only">الباقات</a>
+            <a href="../pages/contact.html" class="mobile-only">اتصل بنا</a>
+            <a href="#" class="mobile-only"class="reservation-btn" >حـجز</a>
+        </div>
+
+        <div class="logo-center">
+            <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle">
+                        <!-- <img src="../media/logo.png" alt="Icon" style="width: 45px;"> -->
+                       <a href="../pages/index.html" style="text-decoration: none;"> <img src="../media/photo_2025-12-26_17-59-07.jpg" style="width: 50px;height: 50px; border-radius: 50% ; border: 4px solid #F5DDD6 ;box-shadow: 0 4px 8px rgba(0,0,0,0.1);"alt="Icon"></a>
+                </div>
+                <span class="logo-word">ـير</span>
+            </div>
+        </div>
+
+        <div class="nav-menu hide-mobile">
+            <a href="../pages/Subscriptions.html">الباقات</a>
+            <a href="../pages/contact.html">اتصل بنا</a>
+            <a href="#" class="reservation-btn">حـجز</a>
+        </div>
+    </div>
+</header>
+
+<script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        menuToggle.classList.toggle('is-active');
+    });
+</script>
+
+<main class="main-container">
+    <section class="hero-box">
+        <div class="hero-content">
+            <!-- <img src="../media/F.png" class="leaf-icon" alt="leaf"> -->
+            
+            <h1>إكلير كافيه</h1>
+            <div class="divider"></div>
+            <p>طعام بسيط وصحي لكل زوار المدينة وعشاق المذاق الرفيع.</p>
+            
+            <a href="#" id="btn-book" class="reservation-btn" >احجز طاولة الآن</a>
+
+            <!-- <img src="../media/FF.png" class="flower-icon" alt="flower"> -->
+        </div>
+    </section>
+</main>
+
+<section class="specials-container">
+    <div class="specials-content">
+        <div class="menu-list">
+            <h2 class="section-title" id="our-specila">عروضنا الخاصة</h2>
+            <p class="section-subtitle">استمتع بأفضل أطباقنا طوال اليوم!</p>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">سموذي</span>
+                    <span class="item-dots"></span>
+                    <span class="item-price">$10</span>
+                </div>
+                <p class="item-details">(موز، ماتشا، سبانخ، حليب اللوز)</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">بيتزا الخضار</span>
+                    <span class="item-dots"></span>
+                    <span class="item-price">$10</span>
+                </div>
+                <p class="item-details">(فطر، بصل، فلفل، باذنجان، بروكلي، طماطم، ثوم)</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">وعاء السلطة</span>
+                    <span class="item-dots"></span>
+                    <span class="item-price">$25</span>
+                </div>
+                <p class="item-details">(روبيان، مانجو، أفوكادو، ليمون، خس)</p>
+            </div>
+
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">شوربة اليقطين</span>
+                    <span class="item-dots"></span>
+                    <span class="item-price">$15</span>
+                </div>
+                <p class="item-details">(زيت زيتون، يقطين، بذور السمسم، كريمة طازجة)</p>
+            </div>
+            
+            <div class="menu-item">
+                <div class="item-header">
+                    <span class="item-name">بانكيك نباتي</span>
+                    <span class="item-dots"></span>
+                    <span class="item-price">$12</span>
+                </div>
+                <p class="item-details">(موز، ماتشا، سبانخ، حليب اللوز)</p>
+            </div>
+        </div>
+
+        <div class="specials-image">
+            <img src="../media/OUR.png" alt="أطباق خاصة">
+        </div>
+    </div>
+</section>
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+<section class="pdf-menu-section">
+    <div class="pdf-menu-header">
+        <h2>قائمة الطعام</h2>
+        <p>يمكنك تحميل قائمة الطعام الخاصة بنا بصيغة PDF.</p>
+    </div>
+
+    <div class="pdf-menu-grid">
+        <div class="pdf-item">
+            <div class="pdf-icon-wrapper">
+                <i data-lucide="coffee"></i> 
+            </div>
+            <h3>قائمة القهوة</h3>
+            <p>يتم تحميص قهوتنا يومياً للحصول على أغنى نكهة. كل كوب يتم طحنه طازجاً في المتجر.</p>
+            <a href="../pages/menue.html" class="pdf-link">افتح القائمة</a>
+        </div>
+
+        <div class="pdf-item">
+            <div class="pdf-icon-wrapper">
+                <i data-lucide="leaf"></i> 
+            </div>
+            <h3>قائمة الطعام</h3>
+            <p>نستخدم مكونات طازجة وأصيلة لإعداد طعام بسيط وشهي. يقدم طوال اليوم، كل يوم.</p>
+            <a href="../pages/menue.html" class="pdf-link">افتح القائمة</a>
+        </div>
+
+        <div class="pdf-item">
+            <div class="pdf-icon-wrapper">
+                <i data-lucide="glass-water"></i> 
+            </div>
+            <h3>قائمة المشروبات</h3>
+            <p>شاي، مشروبات مثلجة، شوكولاتة ساخنة. كل ما هو غير القهوة، طازج ومصنوع يدوياً.</p>
+            <a href="../pages/menue.html" class="pdf-link">افتح القائمة</a>
+        </div>
+    </div>
+</section>
+
+<script>
+  lucide.createIcons();
+</script>
+
+<section class="story-section">
+    <div class="video-container">
+        <div class="video-overlay">
+            <img src="https://images.unsplash.com/photo-1490645935967-10de6ba17061?q=80&w=1200" alt="قصتنا">
+        </div>
+    </div>
+
+    <div class="story-text-wrapper">
+        <h2 class="title-serif">قصتنا</h2>
+        <p class="tagline-bold">نحن واحة هادئة وخضراء في قلب المدينة الصاخبة.</p>
+        
+        <div class="description-text">
+            <p>تأسس أفوكادو كافيه بهدف أن يصبح أفضل كافيه غير رسمي في المدينة. بدأنا بالتعاون مع أفضل الموردين وشراء أجود المكونات لإعداد أطعمة ومشروبات لذيذة لعملائنا. لقد خلقنا أجواءً مريحة تشبه المنزل حتى يشعر زوارنا بالراحة والاسترخاء.</p>
+        </div>
+
+        <a href="../pages/about.html" class="btn-more-about">المزيد عنا</a>
+    </div>
+</section>
+
+<section class="benefits-section">
+    <div class="benefits-bg-text">المزايا</div>
+
+    <div class="benefits-wrapper">
+        <div class="benefit-card card-left">
+            <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?q=80&w=1000" alt="الكافيه">
+            <span class="caption">إكلير كافيه 2022 - تصوير وفاء وآلاء ت.</span>
+        </div>
+
+        <div class="benefit-content">
+            <h2 class="section-title">مميزاتنا</h2>
+            <p class="main-lead">اهرب من صخب المدينة الكبيرة واستمتع بكل لحظة.</p>
+            <div class="sub-text">
+                <p>في أفوكادو كافيه، نقدم أطباقاً بسيطة وشهية ونوفر أجواءً دافئة.</p>
+                <p>إذا كنت تبحث عن مكان هادئ في وسط المدينة، فإن أفوكادو كافيه هو المكان المناسب. كما نوفر اتصال إنترنت مستقر، لذا نرحب بالمستقلين والمبدعين.</p>
+            </div>
+        </div>
+
+        <div class="benefit-card card-right">
+            <img src="https://images.unsplash.com/photo-1556910103-1c02745aae4d?q=80&w=1000" alt="الشيف">
+            <span class="caption">شيفنا المبدع أماندا وينترز</span>
+        </div>
+    </div>
+</section>
+
+<section class="dishes-section">
+    <img src="../media/www.png" class="dish-deco deco-right" alt="">
+
+    <div class="dishes-header">
+        <h2>أطباق الأسبوع</h2>
+        <p>أفضل الاختيارات التي اختارها عملاؤنا في شهر ديسمبر.</p>
+    </div>
+
+    <div class="dishes-grid">
+        <div class="dish-item">
+            <img src="https://images.unsplash.com/photo-1504470695779-75300268aa0e?q=80&w=500" alt="ميل فوي">
+            <h3>ميل فوي</h3>
+            <span class="price">$12</span>
+        </div>
+        <div class="dish-item">
+            <img src="https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=500" alt="شوربة طماطم">
+            <h3>شوربة طماطم</h3>
+            <span class="price">$10</span>
+        </div>
+        <div class="dish-item">
+            <img src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?q=80&w=500" alt="ليمونادة شتوية">
+            <h3>ليمونادة شتوية</h3>
+            <span class="price">$6</span>
+        </div>
+        <div class="dish-item">
+            <img src="https://images.unsplash.com/photo-1506280754576-f6fa8a873550?q=80&w=500" alt="بيلا بروشيتا">
+            <h3>بيلا بروشيتا</h3>
+            <span class="price">$8</span>
+        </div>
+    </div>
+</section>
+
+<section class="booking-section">
+    <div class="booking-container">
+        <div class="booking-text">
+            <h2>هل تبحث عن مكان لإقامة فعالية خاصة؟</h2>
+            <p>اترك بريدك الإلكتروني وسيقوم مديرنا بالتواصل معك لمناقشة التفاصيل!</p>
+        </div>
+
+        <form class="booking-form">
+            <fieldset class="input-field">
+                <label>البريد الإلكتروني*</label>
+                <input type="email" placeholder="" required>
+                <button class="send-button">إرسال</button>
+            </fieldset>
+        </form>
+    </div>
+</section>
+
+
+
+
+
+<footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column side-content">
+            <h4>اتصل بنا</h4>
+            <p>شارع الشاطئ 8020، بروكلين،<br>نيويورك 11209، الولايات المتحدة</p>
+            <p class="email-link">eclaircafe@email.com</p>
+            <p class="phone-link">+1 (234) 567 89 00</p>
+        </div>
+
+        <div class="footer-column middle-content">
+            <div class="f-logo">
+                <!-- <img src="../media/logo.png" alt="شعارنا"> -->
+                <img src="../media/photo_2025-12-26_17-59-07.jpg" style="width: 100px;height: 100px; border-radius: 50% ; border: 4px solid #F5DDD6 ;box-shadow: 0 4px 8px rgba(0,0,0,0.1);"alt="Icon">
+            </div>
+            <div class="footer-hamburger" id="footer-hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <nav class="f-nav" id="footer-nav">
+                <a href="menue.html">القائمة</a>
+                <a href="about.html">من نحن</a>
+                <a href="#our-specila">العروض</a>
+                <a href="CONTACT.html">اتصل بنا</a>
+                <a href="#" class="reservation-btn">احجز الآن</a>
+            </nav>
+
+            <div class="f-socials">
+                <a href="https://www.facebook.com/eclaircafe" target="_blank"> <i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/eclaircafe" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.twitter.com/eclaircafe" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@eclaircafe" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column side-content">
+            <h4>ساعات العمل</h4>
+            <div class="hours-group">
+                <p>الاثنين - الجمعة:</p>
+                <p>08:00 - 22:00</p>
+            </div>
+            <div class="hours-group">
+                <p>السبت - الأحد:</p>
+                <p>10:00 - 16:00</p>
+            </div>
+        </div>
+    </div>
+</footer>
+ <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2>حجز طاولة</h2>
+            <p>احجز مكانك المفضل الآن!</p>
+            <form>
+                <input type="text" placeholder="الاسم*" required>
+                <input type="text" placeholder="رقم الهاتف*" required>
+                <input type="number" placeholder="عدد الأشخاص" required>
+                <input type="text" placeholder="الوقت المفضل" required>
+                <input type="date">
+                <button type="submit" class="submit-btn-modal">إرسال الطلب</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+        // فتح وإغلاق نافذة الحجز
+        const openButtons = document.querySelectorAll('.reservation-btn');
+        const closeModalBtn = document.getElementById('closeModal');
+        const overlay = document.getElementById('modalOverlay');
+
+        openButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                overlay.style.display = 'flex';
+            });
+        });
+
+        closeModalBtn.addEventListener('click', () => overlay.style.display = 'none');
+        window.addEventListener('click', (e) => { 
+            if(e.target == overlay) overlay.style.display = 'none'; 
+        });
+
+        // تشغيل أزرار عرض التفاصيل (Accordion)
+        const buttons = document.querySelectorAll('.toggleBtn');
+        buttons.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const box = btn.parentElement.nextElementSibling;
+                if (box.style.maxHeight === '0px' || box.style.maxHeight === '') {
+                    box.style.maxHeight = box.scrollHeight + "px";
+                    btn.textContent = '−';
+                } else {
+                    box.style.maxHeight = '0';
+                    btn.textContent = '+';
+                }
+            });
+        });
+
+        // منيو الموبايل العلوي
+        const menuBtn = document.getElementById('menuBtn');
+        const closeMenuBtn = document.getElementById('closeBtn');
+        const mainNav = document.getElementById('mainNav');
+
+        menuBtn.onclick = function() { mainNav.classList.add('open'); };
+        closeMenuBtn.onclick = function() { mainNav.classList.remove('open'); };
+
+        // منيو الموبايل السفلي (Footer)
+        const footerBtn = document.getElementById('footer-hamburger');
+        const footerNav = document.getElementById('footer-nav');
+
+        footerBtn.addEventListener('click', () => {
+            footerBtn.classList.toggle('active');
+            footerNav.classList.toggle('show');
+        });
+    </script>
+</body>
+</html>

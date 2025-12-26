@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الاشتراكات - إيكلير كافيه</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="Subscriptions.css">
+</head>
+<body>
+    <div class="container">
+<!-- 
+         <a href="../pages/index.html" class="nav-logo-s">
+              <img src="../media/c9add2b24536ee2eb285918083baf8f6.png" style="width: 80px;height: 80px;">
+         </a> -->
+        
+         <!-- <i class="fa fa-bars menu-icon" id="menuBtn"></i>       --> 
+
+        <header class="main-header">
+    <div class="nav-container">
+        
+        <div class="menu-toggle" id="menuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-menu nav" id="mainNav">
+            
+            <span class="close-icon" id="closeBtn" style="cursor:pointer; font-size:30px; display:none;">&times;</span>
+
+            <a href="menue.html">القائمة</a>
+            <a href="about.html">من نحن</a>
+            <a href="index.html#our-specila">العروض</a>
+            
+            <div class="logo-center">
+                <div class="logo-row">
+                    <span class="logo-word">إكلـ</span>
+
+                    <div class="logo-icon-circle" 
+             onclick="window.location.href='index.html';" 
+             style="cursor: pointer;">
+             
+            <img src="../media/photo_2025-12-26_17-59-07.jpg" 
+                 style="width: 50px; height: 50px; border-radius: 50%; border: 4px solid #F5DDD6; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" 
+                 alt="Icon">
+            </div>
+                    <span class="logo-word">ـير</span>
+                </div>
+            </div>
+
+            <a href="Subscriptions.html">الباقات</a>
+            <a href="CONTACT.html">اتصل بنا</a>
+            <a href="#" class="reservation-btn">حـجز</a>
+        </div>
+    </div>
+</header>
+
+        <div class="title">
+            <h1>
+            <i class="fa-brands fa-envira"></i>
+              الاشتراكات
+            </h1>
+        </div>
+
+
+        <div class="title2">
+            <h1>جرعتك اليومية من الراحة</h1>
+            <span>ادمج طعامك المفضل في روتينك اليومي بكل سلاسة!</span>
+        </div>
+
+
+    <div class="Packages" id="Packages">
+              
+             <div class="card">
+                <div>
+               <i class="fa-solid fa-mug-hot"></i>
+                <h1>تذكرة يومية</h1>
+                <p><b>استمتع بقهوتك وطعامك المفضل طوال الأسبوع.</b>
+                تشمل: دخول لمدة 7 أيام، عروض أسبوعية خاصة، وخدمة سريعة.
+                </p>
+
+                <a href="#form">
+                <button> اختر الباقة</button>
+                </a>
+                </div>
+             </div>
+                
+
+             <div class="card">
+                <div>
+                <i class="fa-solid fa-calendar-week"></i>
+                <h1>الخطة الأسبوعية</h1>
+                <p><b>استمتع بقهوتك وطعامك المفضل طوال الأسبوع.</b>
+                تشمل: دخول لمدة 7 أيام، عروض أسبوعية خاصة، وخدمة سريعة.
+                </p>
+                <a href="#form">
+                <button> اختر الباقة</button>
+                </a>
+                </div>
+             </div>
+
+             <div class="card">
+                <div>
+                <i class="fa-solid fa-crown"></i>
+                <h1>الخطة الشهرية</h1>
+                 <p><b>الخيار الأفضل لعشاق القهوة والطعام الحقيقيين</b>
+                   تشمل: زيارات غير محدودة، خصومات حصرية وتجربة <b>VIP</b> فاخرة
+                </p>
+                <a href="#form">
+                <button> اختر الباقة</button>
+                </a>
+                </div>
+             </div>
+
+        </div>
+
+<div class="procces">
+
+    <div>اختر</div>
+
+    <i class="fa-solid fa-arrow-left"></i>
+
+
+    <div style="width: 120px;height: 120px;" class="circle2">
+        <i class="fa-solid fa-money-check-dollar"></i>
+    </div>
+    <i class="fa-solid fa-arrow-left"></i>
+
+
+    <div style="width: 140px;height: 140px;" class="circle3">
+        استمتع
+    </div>
+
+</div>
+
+<div class="form">
+
+    <form id="form">
+        <fieldset>
+            <h1>ابدأ رحلتك معنا</h1>
+            <div>
+                <div class="firstcolumn">
+                  <input type="text" placeholder="الاسم الكامل" required>
+                  <br>
+                  <input type="tel" placeholder="رقم الهاتف" pattern="[0-9*]" maxlength="10" required>
+                  <br>
+                  <br>
+                  <select name="plan" id="plan">
+                    <option>تذكرة يومية</option>
+                    <option>خطة أسبوعية</option>
+                    <option>خطة شهرية</option>
+                  </select>
+                </div>
+                
+                <div class="secondcolumn">
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <br>
+                <input type="text" placeholder="تفاصيل الباقة" id="packages-D" required>
+                <br>
+                <label for="packages-D">تاريخ البدء:</label>
+                <input type="date">
+                </div>
+            </div>
+
+            <input type="submit" value="انضم لعائلتنا" class="submit">
+            <p>يمكنك الاطلاع على 
+                <a href="../pages/menue.html">القائمة</a>  
+                  لبناء روتينك الخاص
+            </p>
+        </fieldset>
+    </form>
+</div>
+
+<div class="footer">
+      <div class="_footer">
+          <h2 style="color:#322f2f;">اتصل بنا</h2>
+           <span>8020 شور رود، بروكلين،</span>
+           <span>نيويورك 11209، أمريكا</span>
+           <br>
+          <span>Éclaircafe@email.com</span>
+          <span>+1 (234) 567 89 00</span>
+      </div>
+
+      <div class="_footer" style="gap: 40px;" >
+        <!-- <img src="../media/logo.png" style="width: 80px;height: 80px;"> -->
+        <img src="../media/photo_2025-12-26_17-59-07.jpg" style="width: 100px;height: 100px; border-radius: 50% ; border: 4px solid #F5DDD6 ;box-shadow: 0 4px 8px rgba(0,0,0,0.1);"alt="Icon">
+        <div class="footer-hamburger" id="footer-hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+        <div class="_footer-nav" id="footer-nav">
+          <a href="menue.html">القائمة</a>
+          <a href="about.html">من نحن</a>
+          <a href="../pages/index.html#our-specila">العروض</a>
+          <a href="../pages/Subscriptions.html">الباقات</a>
+          <a href="../pages/contact.html">اتصل بنا</a>
+          <a class="reservation-btn">الحجز</a>
+        </div>
+
+        <div class="_footer-nav _footer-s">
+             <a href="https://www.facebook.com/eclaircafe" target="_blank"> <i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/eclaircafe" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.twitter.com/eclaircafe" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@eclaircafe" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+      </div>
+      
+      <div class="_footer">
+          <h2 style="color:#322f2f;">ساعات العمل</h2>
+           <span>الاثنين - الجمعة:</span>
+           <span>08:00 - 22:00</span>
+           <br>
+          <span>السبت - الأحد:</span>
+          <span>10:00 - 16:00</span>
+      </div>
+      <hr>
+</div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2>حجز طاولة</h2>
+            <p>قم بحجز طاولتك في الكافيه الآن!</p>
+            <form>
+                <input type="text" placeholder="الاسم*" required>
+                <input type="text" placeholder="رقم الهاتف*" required>
+                <input type="number" placeholder="عدد الأشخاص" required>
+                <input type="text" placeholder="الوقت" required>
+                <input type="date">
+                <button type="submit" class="submit-btn-modal">تأكيد الحجز</button>
+            </form>
+        </div>
+    </div>
+
+<script>
+const menuBtn = document.getElementById('menuBtn');
+const closeBtn = document.getElementById('closeBtn');
+const mainNav = document.getElementById('mainNav');
+
+menuBtn.onclick = function() {
+    mainNav.classList.add('open');
+};
+closeBtn.onclick = function() {
+    mainNav.classList.remove('open');
+};
+
+const reservationOverlay = document.getElementById('modalOverlay');
+const modalXBtn = document.getElementById('closeModal');
+const allReserveBtns = document.querySelectorAll('.reservation-btn');
+
+allReserveBtns.forEach(btn => {
+    btn.onclick = (e) => {
+        e.preventDefault();
+        reservationOverlay.style.display = 'flex';
+    };
+});
+
+if(modalXBtn) {
+    modalXBtn.onclick = function() {
+        reservationOverlay.style.display = 'none';
+    };
+}
+
+window.onclick = (e) => {
+    if (e.target == reservationOverlay) {
+        reservationOverlay.style.display = 'none';
+    }
+};
+
+const footerBtn = document.getElementById('footer-hamburger');
+const footerNav = document.getElementById('footer-nav');
+footerBtn.onclick = () => {
+    footerBtn.classList.toggle('active');
+    footerNav.classList.toggle('show');
+};
+</script>
+
+</body>
+</html>

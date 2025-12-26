@@ -1,0 +1,631 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@100..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Changa+One:ital@0;1&family=Cinzel:wght@400..900&family=DM+Serif+Display:ital@0;1&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Coming+Soon&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Changa+One:ital@0;1&family=Cinzel:wght@400..900&family=DM+Serif+Display:ital@0;1&family=Josefin+Sans:ital,wght@0,100..700;1,100..700&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Exo:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+body{
+    background-color:#fef3f2;
+}
+
+
+
+
+    .container{
+        display: grid;
+        grid-template-areas:"main-header" "title" "menu" "title2" "cards" "footer" ;
+        gap: 80px;
+        /* background-color: aqua; */
+        align-items: center;
+    }
+
+
+    /* Header & Nav */
+/* Header & Nav */
+.main-header { 
+    grid-area:main-header ;
+    display: main-header;
+    /* background-color: #fdf1ed;  */
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.03); 
+    background-color:#fef3f2;
+}
+
+.nav-container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; 
+    gap: 50px; 
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px; 
+}
+
+.nav-item, .nav-menu a {
+    text-decoration: none; 
+    color: #7a7a7a;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    /* التعديلات الجديدة تبدأ هنا */
+    position: relative;        /* ضروري لتحديد موقع الخط بالنسبة للنص */
+    padding-bottom: 5px;       /* مسافة بين النص والخط */
+    transition: color 0.3s;    /* سلاسة في تغيير لون النص */
+     margin-top: 20px;
+}
+
+/* إنشاء الخط السفلي (مخفي افتراضياً) */
+.nav-item::after, .nav-menu a::after {
+    content: '';               /* عنصر فارغ لرسم الخط */
+    position: absolute;
+    width: 0;                  /* العرض صفر ليكون مخفياً */
+    height: 1.5px;             /* سُمك الخط */
+    bottom: 14px;                 /* مكانه في الأسفل */
+    left: 0;                   /* يبدأ الظهور من اليسار */
+    background-color: #333;    /* لون الخط الأسود كما في الصورة */
+    transition: width 0.3s ease; /* حركة تمدد الخط بسلاسة */
+}
+
+/* تأثير تمرير الماوس: إظهار الخط وتغيير لون النص */
+.nav-item:hover::after, .nav-menu a:hover::after {
+    width: 100%;               /* يتمدد الخط ليغطي عرض الكلمة بالكامل */
+}
+
+.nav-item:hover, .nav-menu a:hover {
+    color: #333;               /* يصبح لون النص أغمق عند التمرير */
+}
+
+.logo-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo-word {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #f5ddd6; /* لون باهت كما في الصورة */
+    letter-spacing: 5px;
+}
+
+
+
+
+     
+
+
+    
+    
+
+    .title{
+      grid-area: title;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      background-color:#f0d2cf;
+      margin-top: 30px;
+      margin-left: 40px;
+      margin-right: 40px;
+      height: 300px;
+      
+
+    }
+
+
+    .title h1{
+        font-size: 70px;
+        color: #fbf4f3;
+    }
+
+    .title p{
+        background-color: aqua;
+        margin-top: -20px;
+    }
+
+   
+    .menu{
+        grid-area: menu;
+        justify-items: center;
+
+    }
+
+
+    
+
+     .title2 {
+        display: flex;
+        flex-direction: column;
+        justify-content:center;
+        align-items: center;
+        
+     }
+     .title2 span{
+        font-size: 30px;
+        color: #322f2f;
+     }
+
+
+
+    .cards{
+        grid-area: cards;
+        display: grid;
+        grid-template-rows: repeat(3,400px);
+        grid-template-columns: repeat(1,1fr);
+        row-gap: 30px;
+        background-color:#fef3f2;
+    }
+
+
+    
+
+    .cards div img{
+      width: 600px;
+      height: 400px;
+      
+    }
+
+
+    .img-card {
+      display: flex;
+      flex-direction: row;
+      background-color:#f6e3e2;
+      margin-left: 40px;
+      margin-right: 40px;
+      justify-content: center; 
+      align-items: center;
+      
+    }
+
+    .desc-card{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        margin: 0 auto;
+        width: 390px;
+        font-size: 20px;
+        font-family: "Exo", sans-serif;
+        font-family: "Coming Soon", cursive; 
+        color:#383737;
+
+    }
+          
+        .desc-card h3{
+               font-family: "Roboto Slab", serif;
+        }
+
+
+    .footer{
+        grid-area: footer;
+        display: grid;
+        grid-template-columns: 1fr 2fr 1fr;
+        grid-template-rows: repeat(1,2fr);
+        margin-bottom:-50px;
+        background-color:#ffedec; 
+    }
+    .footer ._footer{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        
+        
+    }
+    .footer div span{
+        line-height: 1.8;
+        font-family: "Roboto Slab", serif;
+        color: #585656;
+        
+    }
+    
+/* Reservation Modal */
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); display: none; justify-content: center; align-items: center; z-index: 9999 !important; }
+.modal-content { background: #fdf1ed; width: 90%; max-width: 500px; padding: 50px; position: relative; text-align: center; }
+.close-modal { position: absolute; top: 20px; right: 20px; font-size: 24px; cursor: pointer; color: #ec7a63;z-index: 10000 !important; }
+.modal-content h2 { font-family: 'Playfair Display', serif; font-size: 32px; letter-spacing: 5px; margin-bottom: 10px; }
+.modal-content input { width: 100%; background: transparent; border: none; border-bottom: 1px solid #333; margin-bottom: 25px; padding: 10px 0; outline: none; }
+.submit-btn-modal { background-color: #ec7a63; color: white; border: none; padding: 15px 0; width: 100%; cursor: pointer; font-weight: bold; margin-top: 10px; }
+.reservation-btn {
+    position: relative;
+    z-index: 1001; /* لضمان أن الزر فوق أي طبقة شفافة */
+    cursor: pointer !important; /* للتأكد أن علامة اليد تظهر عند المرور عليه */
+}
+
+    /* ._footer{
+        background-color: #858281;
+        display: grid;
+        grid-template-rows: 2fr 1fr 1fr;
+
+        
+    } */
+
+    ._footer-nav{
+       display: flex;
+       flex-direction: row;
+       gap: 50px;
+        
+    }
+
+      ._footer-nav a{
+        text-decoration: none;
+        color: #433f3f;
+        transition: all ease-in-out 0.3s;
+      }
+      ._footer-nav a:hover{
+        text-decoration: underline;
+         color: #0c0b0b;
+      }
+        
+
+   
+
+
+
+
+      .tabs-nav {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            border-bottom: 2px solid #eee;
+            margin-bottom: 30px;
+        }
+
+        .tab-btn {
+            padding: 10px 5px;
+            cursor: pointer;
+            font-size: 23px;
+            color: #888;
+            transition: 0.3s;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .tab-btn.active { color: #000; font-weight: bold; }
+
+        /* الخط المتحرك */
+        .underline {
+            position: absolute;
+            bottom: -2px;
+            height: 3px;
+            background-color: #d35400;
+            transition: all 0.3s ease;
+        }
+
+        /* حاوية المحتوى */
+        .tab-content {
+            display: none; /* إخفاء الكل افتراضياً */
+            animation: fadeIn 0.5s ease;
+        }
+
+        .tab-content.active {
+            display: block; /* إظهار القسم المختار فقط */
+        }
+
+        /* تأثير ظهور بسيط */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* تنسيق قائمة الطعام التجريبية */
+        .menu-grid { display: grid; grid-column: 1fr 1fr; gap: 20px; }
+
+
+     .item { border-bottom: 1px dotted #ccc; padding: 10px 0; display: flex; justify-content:center;font-family:Arial, Helvetica, sans-serif;font-size: 20px;color: #514f4f; }
+
+   .menu-btn{
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+   }
+   button{
+    width: fit-content;
+    height: 50px;
+    border: 2px solid #d4bdba;
+    background-color: #d4bdba;
+    color: #484646;
+    font-family: cursive;
+    font-size: 18px;
+    transition: all ease-in-out 0.2s;
+   }
+
+    button:hover{
+       cursor: pointer;
+       background-color: #ffeeeb; 
+       
+    }
+   
+
+   
+
+
+ 
+
+/* شااات */
+/* --- Responsive Adjustments --- */
+
+@media screen and (max-width: 1024px) {
+    .nav-container {
+        flex-wrap: wrap; /* يمنع تداخل الروابط */
+        gap: 10px;
+    }
+    
+    .img-card img {
+        width: 45% !important; /* تصغير الصور بجنب بعضها */
+        height: auto;
+    }
+
+    .fa .fa-star{
+        font-size: 13px;
+        color: #ffbab4;
+    }
+
+    .title h1 {
+        font-size: 90px;
+    }
+
+
+}
+/* Media Query للشاشات الصغيرة (الموبايل) */
+@media screen and (max-width: 768px) {
+    
+    /* 1. الحاوية الكبرى: تقليل الفجوات */
+    .container {
+        gap: 40px;
+    }
+
+    /* 2. الناف بار: تحويله لعمود أو إخفاء بعض العناصر
+    .nav-container {
+        flex-wrap: wrap; /* يسمح للعناصر بالنزول سطر جديد */
+        /* gap: 15px;
+        padding: 10px;
+    }
+    .nav-container a {
+        font-size: 14px;
+    } */ */
+
+    /* 3. العنوان الرئيسي: تصغير الخط */
+    .title h1 {
+        font-size: 40px;
+        text-align: center;
+    }
+
+    /* 4. قائمة الطعام (Tabs): جعلها قابلة للتمرير عرضياً إذا كانت طويلة */
+    .tabs-nav {
+        gap: 15px;
+        overflow-x: auto;
+        justify-content: flex-start;
+        padding: 10px;
+        
+    }
+    .tab-btn {
+        font-size: 18px;
+        white-space: nowrap; /* لمنع الكلمات من النزول سطر جديد */
+    }
+
+    /* 5. الكروت (Chef's Specials): التغيير الأهم */
+    .cards {
+        grid-template-rows: auto; /* إلغاء الـ 400px الثابتة */
+        grid-template-columns: 1fr; /* عنصر واحد في كل سطر */
+    }
+
+    .img-card {
+        flex-direction: column !important; /* الصورة فوق النص دائماً */
+        margin-left: 10px;
+        margin-right: 10px;
+        height: auto;
+    }
+
+    .cards div img {
+        width: 100%; /* الصورة تأخذ عرض الشاشة بالكامل */
+        height: auto; /* المحافظة على تناسب الصورة */
+    }
+
+    .desc-card {
+        width: 100%;
+        padding: 0px;
+        text-align: center;
+        font-size: 10px;
+    }
+
+    /* 6. الفوتر: تحويل الأعمدة لسطور */
+    .footer {
+        grid-template-columns: 1fr; /* عمود واحد فقط */
+        text-align: center;
+        gap: 30px;
+    }
+    
+    ._footer-nav {
+        flex-direction: row; /* روابط الفوتر تحت بعضها */
+        gap: 15px;
+    }
+
+    /* 7. نقاط قائمة الطعام (الخطوط المنقطة) */
+    .item {
+        font-size: 14px;
+        /* flex-direction: column; السعر تحت الاسم في الشاشات الصغيرة جداً */
+        gap: 5px;
+    }
+    
+    /* .item span:nth-child(2) {
+        display: none; /* إخفاء الخطوط الطويلة جداً (________) في الموبايل */
+    } 
+
+body {
+    background-color: #fef3f2;
+    direction: rtl; /* لجعل الاتجاه من اليمين لليسار */
+    font-family: 'Tajawal', sans-serif; /* الخط الأساسي للنصوص */
+}
+
+/* خط فخم للعناوين */
+/* h1, h2, h3, .nav-container a, .tab-btn {
+    font-family: 'Amiri', serif !important;
+} */
+
+h1, h2, h3, .tab-btn {
+    font-family: 'Amiri', serif !important;
+}
+
+/* لضمان عدم تداخل الأرقام والرموز في قائمة الطعام */
+.item {
+    direction: ltr; /* السعر يبقى يسار والاسم يمين بشكل متناسق */
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.item span:first-child {
+    direction: rtl; /* النص داخل السطر يبقى عربي */
+}
+
+/* تعديل بسيط لخط الموبايل */
+@media screen and (max-width: 768px) {
+    .desc-card {
+        font-size: 16px; /* توضيح الخط في الموبايل */
+    }
+
+    .title2 span{
+        font-size: 20px;
+        color: #322f2f;
+     }
+}
+
+
+
+
+/* تنسيق زر القائمة (الهمبرغر) */
+@media (max-width: 768px) {
+    /* تنسيق زر الهامبرغر في الفوتر */
+    .footer-hamburger {
+        display: flex;
+        flex-direction: column;
+        gap: 4px;
+        cursor: pointer;
+        margin-bottom: 15px;
+    }
+
+    .footer-hamburger span {
+        width: 20px;
+        height: 2px;
+        background-color: #333;
+        transition: 0.3s;
+    }
+
+    /* تحويل قائمة الفوتر لتصبح رأسية ومخفية افتراضياً في الجوال */
+    ._footer-nav {
+        display: none; /* مخفية */
+        flex-direction: column;
+        gap: 15px;
+        width: 100%;
+        margin-bottom: 20px;
+    }
+
+    /* إظهار القائمة عند التفعيل */
+    ._footer-nav.show {
+        display: flex;
+    }
+
+    /* حركة بسيطة لزر الهامبرغر عند الفتح */
+    .footer-hamburger.active span:nth-child(1) { transform: rotate(45deg) translate(4px, 4px); }
+    .footer-hamburger.active span:nth-child(2) { opacity: 0; }
+    .footer-hamburger.active span:nth-child(3) { transform: rotate(-45deg) translate(4px, -4px); }
+}
+
+
+
+
+
+
+
+
+/* الحاوية الأساسية للـ Nav */
+.nav-container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; 
+    /* المسافة بين العناصر تصغر تلقائياً مع الشاشة */
+    gap: clamp(10px, 4vw, 50px); 
+    padding: 0 15px;
+}
+
+/* تصغير الخط تدريجياً */
+.nav-menu a, .nav-item {
+    text-decoration: none; 
+    color: #7a7a7a;
+    /* الخط يبدأ 15px ويصغر لـ 11px حسب عرض الشاشة */
+    font-size: clamp(11px, 1.2vw, 15px); 
+    font-weight: 600;
+    white-space: nowrap; /* يمنع الكلمة تنقسم لسطرين */
+    letter-spacing: 1px;
+    transition: all 0.3s ease;
+}
+
+/* تصغير اللوجو تدريجياً */
+.logo-word {
+    font-family: 'Amiri', serif;
+    /* الخط يبدأ 32px ويصغر لـ 20px */
+    font-size: clamp(20px, 2.5vw, 32px); 
+    color: #f5ddd6; 
+}
+
+.logo-icon-circle img {
+    /* حجم أيقونة اللوجو تصغر مع الشاشة */
+    width: clamp(30px, 4vw, 45px); 
+    height: auto;
+}
+
+/* المسافة داخل الـ menu تصغر حتى هي */
+.nav-menu {
+    display: flex;
+    gap: clamp(10px, 3vw, 50px); 
+}
+
+/* --- تعديلات ذكية للشاشات الصغيرة --- */
+
+@media screen and (max-width: 1024px) {
+    .nav-container {
+        gap: 15px; /* تقليل الفجوة الإجمالية */
+    }
+    .nav-menu a {
+        letter-spacing: 0.3px; /* تضييق المسافة بين الحروف */
+    }
+}
+
+@media screen and (max-width: 850px) {
+    .nav-container {
+        padding: 0 5px;
+    }
+    /* إلغاء الـ Padding الزايد لتوفير مساحة */
+    .nav-item, .nav-menu a {
+        padding-bottom: 2px;
+    }
+}
+
+/* شاشة الموبايل الصافية */
+@media screen and (max-width: 768px) {
+    /* هنا تقدر تخلي الناف يختفي أو يستمر في التصغير حسب رغبتك */
+    /* لو تبي الروابط تقعد ظاهرة وصغيرة جداً استمر في استخدام clamp */
+}
+
+.nav-item, .nav-menu a {
+    text-decoration: none; 
+    color: #7a7a7a;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 5px;
+    /* التعديلات الجديدة تبدأ هنا */
+    position: relative;        /* ضروري لتحديد موقع الخط بالنسبة للنص */
+    padding-bottom: 10px;       /* مسافة بين النص والخط */
+    transition: color 0.3s;    /* سلاسة في تغيير لون النص */
+}
+

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إكلير كافيه | اتصل بنا</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- <header class="main-header">
+    <div class="nav-container">
+        <div class="nav-menu">
+            <a href="menue.html">القائمة</a>
+            <a href="about.html">من نحن</a>
+            <a href="#">العروض</a>
+        </div>
+
+        <div class="logo-center">
+            <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle">
+                    <img src="../media/logo.png" alt="Icon">
+                </div>
+                <span class="logo-word">ـير</span>
+            </div>
+        </div>
+
+        <div class="nav-menu">
+            <a href="#">آراء العملاء</a>
+            <a href="CONTACT.html">اتصل بنا</a>
+            <a href="#" class="reservation-btn">الحجوزات</a>
+        </div>
+    </div>
+</header> -->
+
+
+
+<header class="main-header">
+    <div class="nav-container">
+        <div class="menu-toggle" id="mobile-menu">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-menu" id="nav-links">
+            <!-- <div class="mobile-logo-inside">
+                <img src="../media/logo.png" alt="Logo">
+            </div> -->
+
+            <a href="../pages/menue.html">القائمة</a>
+            <a href="../pages/about.html">من نحن</a>
+            <a href="index.html#our-specila">العروض</a>
+
+           <!-- <div class="logo-center" >
+               <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle">
+                    <img src="../media/logo.png" alt="Icon">
+                </div>
+                <span class="logo-word">ـير</span>
+                </div>
+            </div> -->
+
+            <!-- <a href="../pages/Subscriptions.html" class="mobile-only">الباقات</a>
+            <a href="#" class="mobile-only">اتصل بنا</a>
+            <a href="#" class="reservation-btn">حـجز</a> -->
+        </div>
+
+        <div class="logo-center">
+            <div class="logo-row">
+                <span class="logo-word">إكلـ</span>
+                <div class="logo-icon-circle" 
+             onclick="window.location.href='index.html';" 
+             style="cursor: pointer;">
+             
+            <img src="../media/photo_2025-12-26_17-59-07.jpg" 
+                 style="width: 50px; height: 50px; border-radius: 50%; border: 4px solid #F5DDD6; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" 
+                 alt="Icon">
+        </div>
+                <span class="logo-word">ـير</span>
+            </div>
+        </div>
+
+        <div class="nav-menu hide-mobile">
+            <a href="../pages/Subscriptions.html">الباقات</a>
+            <a href="#">اتصل بنا</a>
+            <a href="#" class="reservation-btn">الحجز</a>
+        </div>
+    </div>
+</header>
+
+<script>
+    const menuToggle = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('nav-links');
+
+    menuToggle.addEventListener('click', () => {
+        navLinks.classList.toggle('active');
+        menuToggle.classList.toggle('is-active');
+    });
+</script>
+
+
+
+
+
+
+
+
+
+    <section class="hero-section">
+        
+        <div class="hero-banner">
+            <img src="../media/F.png" class="leaf-left" alt="leaf" >
+            <h1>اتصل بنا</h1>
+            <img src="../media/FF.png" class="flower-right"  alt="flower">
+        </div>
+        
+        
+    </section>
+
+    <section class="contact-info">
+        <div class="container">
+            <div class="info-box">
+                <i class="fas fa-phone-alt"></i>
+                <h3>اتصل بنا</h3>
+                <p>+218 91 000 00 00</p>
+                <p>+218 92 000 00 00</p>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>موقعنا</h3>
+                <p>شارع الاستقلال، طرابلس</p>
+                <p>ليبيا</p>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-envelope"></i>
+                <h3>راسلنا</h3>
+                <p>eclaircafe@email.com</p>
+            </div>
+            <div class="info-box">
+                <i class="fas fa-clock"></i>
+                <h3>ساعات العمل</h3>
+                <p>الاثنين-الجمعة: 08:00-22:00</p>
+                <p>السبت-الأحد: 10:00-16:00</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="form-section">
+        <div class="form-wrapper">
+            <div class="image-side">
+                <img src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&q=80&w=1000" alt="Cafe">
+            </div>
+            <div class="form-side">
+                <form>
+                    <input type="text" placeholder="أدخل الاسم الكامل" required >
+                    <input type="text" placeholder="أدخل رقم الهاتف" required>
+                    <input type="email" placeholder="أدخل البريد الإلكتروني" required>
+                    <textarea placeholder="اكتب رسالتك هنا..." rows="3"></textarea>
+                    <button type="submit" class="submit-btn">إرسال الطلب</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer">
+    <div class="footer-container">
+        <div class="footer-column side-content">
+            <h4>اتصل بنا</h4>
+            <p>طرابلس، ليبيا</p>
+            <p class="email-link">eclaircafe@email.com</p>
+            <p class="phone-link">+218 91 000 00 00</p>
+        </div>
+
+        <div class="footer-column middle-content">
+            <div class="f-logo">
+                <!-- <img src="../media/logo.png" alt="Logo"> -->
+                <img src="../media/photo_2025-12-26_17-59-07.jpg" style="width: 100px;height: 100px; border-radius: 50% ; border: 4px solid #F5DDD6 ;box-shadow: 0 4px 8px rgba(0,0,0,0.1);"alt="Icon">
+            </div>
+            <div class="footer-hamburger" id="footer-hamburger">
+                <span></span><span></span><span></span>
+            </div>
+            <nav class="f-nav" id="footer-nav">
+                <a href="menue.html">القائمة</a>
+                <a href="about.html">من نحن</a>
+                <a href="#">العروض</a>
+                <a href="CONTACT.html">اتصل بنا</a>
+                <a href="#" class="reservation-btn">الحجوزات</a>
+            </nav>
+
+            <div class="f-socials">
+                <a href="#"><i class="fab fa-facebook-f"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+            </div>
+        </div>
+
+        <div class="footer-column side-content">
+            <h4>ساعات العمل</h4>
+            <div class="hours-group">
+                <p>الاثنين-الجمعة:</p>
+                <p>08:00-22:00</p>
+            </div>
+            <div class="hours-group">
+                <p>السبت-الأحد:</p>
+                <p>10:00-16:00</p>
+            </div>
+        </div>
+    </div>
+</footer>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">×</span>
+            <h2>حجز طاولة</h2>
+            <p>احجز طاولتك الآن في كافيه إكلير</p>
+            <form>
+                <input type="text" placeholder="الاسم*" required>
+                <input type="text" placeholder="رقم الهاتف*" required>
+                <input type="number" placeholder="عدد الأشخاص" required>
+                <input type="text" placeholder="الوقت" required>
+                <input type="date">
+                <button type="submit" class="submit-btn-modal">تأكيد الحجز</button>
+            </form>
+        </div>
+    </div>
+
+    <script>
+    const openButtons = document.querySelectorAll('.reservation-btn');
+    const closeBtn = document.getElementById('closeModal');
+    const overlay = document.getElementById('modalOverlay');
+
+    openButtons.forEach(btn => {
+        btn.addEventListener('click', (e) => {
+            e.preventDefault();
+            overlay.style.display = 'flex';
+        });
+    });
+
+    closeBtn.addEventListener('click', () => overlay.style.display = 'none');
+    window.addEventListener('click', (e) => { if(e.target == overlay) overlay.style.display = 'none'; });
+
+    const footerBtn = document.getElementById('footer-hamburger');
+    const footerNav = document.getElementById('footer-nav');
+    footerBtn.addEventListener('click', () => {
+        footerBtn.classList.toggle('active');
+        footerNav.classList.toggle('show');
+    });
+    </script>
+</body>
+</html>

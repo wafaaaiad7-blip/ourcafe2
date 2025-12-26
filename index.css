@@ -1,0 +1,928 @@
+/* إعدادات عامة */
+body {
+    background-color:#fef3f2;
+    margin: 0;
+    /* استبدال الخطوط بخطوط عربية */
+    font-family: 'Cairo', 'Montserrat', sans-serif;
+    color: #333;
+    direction: rtl; /* تفعيل الاتجاه من اليمين لليسار */
+    
+}
+
+/* العناوين الكبيرة نستخدم لها خط "أميري" الفخم */
+h1, h2, h3, .logo-word, .title-serif {
+    font-family: 'Amiri', 'Playfair Display', serif !important;
+}
+
+/* باقي الكود الخاص بك يوضع هنا كما هو تماماً */
+/* ... (أكملي وضع الـ CSS الخاص بك هنا) ... */
+
+.benefit-content {
+    width: 33%;
+    text-align: right; /* تعديل المحاذاة لليمين بما أن اللغة عربية */
+    padding: 0 30px;
+}
+
+/* Header & Nav */
+/* Header & Nav */
+.main-header { 
+    /* background-color: #fdf1ed;  */
+    padding: 25px 0;
+    border-bottom: 1px solid rgba(0,0,0,0.03); 
+    background-color:#fef3f2;
+}
+
+.nav-container {
+    display: flex; 
+    justify-content: center; 
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto; 
+    gap: 50px; 
+}
+
+.nav-menu {
+    display: flex;
+    gap: 50px; 
+}
+
+.nav-item, .nav-menu a {
+    text-decoration: none; 
+    color: #7a7a7a;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    /* التعديلات الجديدة تبدأ هنا */
+    position: relative;        /* ضروري لتحديد موقع الخط بالنسبة للنص */
+    padding-bottom: 5px;       /* مسافة بين النص والخط */
+    transition: color 0.3s;    /* سلاسة في تغيير لون النص */
+}
+
+/* إنشاء الخط السفلي (مخفي افتراضياً) */
+.nav-item::after, .nav-menu a::after {
+    content: '';               /* عنصر فارغ لرسم الخط */
+    position: absolute;
+    width: 0;                  /* العرض صفر ليكون مخفياً */
+    height: 1.5px;             /* سُمك الخط */
+    bottom: 0;                 /* مكانه في الأسفل */
+    left: 0;                   /* يبدأ الظهور من اليسار */
+    background-color: #333;    /* لون الخط الأسود كما في الصورة */
+    transition: width 0.3s ease; /* حركة تمدد الخط بسلاسة */
+}
+
+/* تأثير تمرير الماوس: إظهار الخط وتغيير لون النص */
+.nav-item:hover::after, .nav-menu a:hover::after {
+    width: 100%;               /* يتمدد الخط ليغطي عرض الكلمة بالكامل */
+}
+
+.nav-item:hover, .nav-menu a:hover {
+    color: #333;               /* يصبح لون النص أغمق عند التمرير */
+}
+
+.logo-row {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.logo-word {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: #f5ddd6; /* لون باهت كما في الصورة */
+    letter-spacing: 5px;
+}
+
+
+
+
+/* القسم الرئيسي والمربع الوردي */
+.main-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 50px;
+}
+
+.hero-box {
+    background-color:#f0d2cf;
+    width: 90%; /* يجعل المربع عريض كما في الصورة */
+    max-width: 1100px;
+    padding: 50px 0px;
+    position: relative;
+    text-align: center;
+    margin-top: 30px;
+}
+
+.hero-content h1 {
+    font-family: 'Playfair Display', serif;
+    color: #fff;
+    font-size: 65px;
+    letter-spacing: 12px;
+    margin: 0;
+    font-weight: 400;
+}
+
+.divider {
+    width: 60px;
+    height: 1.5px;
+    background-color: #fff;
+    margin: 20px auto;
+}
+
+.hero-content p {
+    color: #fff;
+    font-size: 16px;
+    letter-spacing: 1.5px;
+    margin-bottom: 40px;
+    opacity: 0.9;
+}
+
+
+#btn-book {
+    background-color: #fff;
+    color: #a06868;
+    text-decoration: none;
+    padding: 15px 45px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+#btn-book:hover {
+    background-color:#f9eaea;
+    color: #a06868;
+}
+
+/* الأيقونات التزيينية داخل المربع */
+.leaf-icon {
+    position: absolute;
+    top: 30px;
+    left: 40px;
+    width: 80px;
+    opacity: 0.7;
+}
+
+.flower-icon {
+    position: absolute;
+    bottom: 20px;
+    right: 40px;
+    width: 100px;
+    opacity: 0.7;
+}
+
+/* عنوان القسم السفلي
+.specials-section {
+    width: 85%;
+    max-width: 1100px;
+    margin-top: 80px;
+}
+
+.specials-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    letter-spacing: 4px;
+    color: #333;
+} */
+/* تنسيق قسم العروض */
+.specials-container {
+    width: 100%;
+    background-color: #fdf1ed; /* نفس خلفية الصفحة */
+    padding: 80px 0;
+    display: flex;
+    justify-content: center;
+}
+
+.specials-content {
+    display: flex; /* لجعلهما بجانب بعضهما */
+    width: 85%;
+    max-width: 1100px;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+/* القائمة جهة اليسار */
+.menu-list {
+    flex: 1;
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    letter-spacing: 3px;
+    margin-bottom: 5px;
+}
+
+.section-subtitle {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 40px;
+}
+
+/* تنسيق عنصر المنيو */
+.menu-item {
+    margin-bottom: 25px;
+}
+
+.item-header {
+    display: flex;
+    align-items: baseline; /* موازنة النص مع النقاط */
+}
+
+.item-name {
+    font-family: 'Playfair Display', serif;
+    font-size: 18px;
+    color: #333;
+}
+
+/* النقاط التي تربط الاسم بالسعر */
+.item-dots {
+    flex: 1;
+    border-bottom: 1px solid #ccc;
+    margin: 0 10px;
+    height: 1px;
+}
+
+.item-price {
+    font-family: 'Playfair Display', serif;
+    font-weight: bold;
+    color: #333;
+}
+
+.item-details {
+    font-size: 12px;
+    color: #888;
+    margin-top: 5px;
+}
+
+/* الصورة جهة اليمين */
+.specials-image {
+    flex: 1;
+}
+
+.specials-image img {
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+    box-shadow: 10px 10px 0px #e8c5c5; /* لمسة جمالية: ظل وردي خلف الصورة */
+}
+
+
+/* للتوافق مع الموبايل */
+@media (max-width: 768px) {
+    .specials-content {
+        flex-direction: column;
+    }
+    .specials-image {
+        order: -1; /* الصورة تظهر فوق المنيو في الموبايل */
+    }
+}
+.pdf-menu-section {
+    padding: 100px 5%;
+    background-color: #ffffff;
+    text-align: center;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.pdf-menu-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    letter-spacing: 6px;
+    font-weight: 400;
+    margin-bottom: 10px;
+}
+
+/* حل مشكلة ترتيب العناصر بجانب بعض */
+.pdf-menu-grid {
+    display: grid;
+    /* هذا السطر يوزعهم 3 أعمدة متساوية */
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 20px;
+    max-width: 1100px;
+    margin: 50px auto 0 auto; /* التوسيط */
+}
+
+.pdf-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* تنسيق الأيقونة الرفيعة الخضراء */
+.pdf-icon-wrapper i {
+    width: 45px;
+    height: 45px;
+    stroke: #b2c2b3; /* اللون الأخضر الباهت من الصورة الأصلية */
+    stroke-width: 1.2px; /* خط رفيع */
+    margin-bottom: 20px;
+}
+
+.pdf-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 22px;
+    font-weight: 400;
+    margin-bottom: 15px;
+}
+
+.pdf-item p {
+    font-size: 13px;
+    line-height: 1.7;
+    color: #777;
+    margin-bottom: 20px;
+    max-width: 250px; /* ليظهر النص منسقاً */
+}
+
+.pdf-link {
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    color: #333;
+    text-decoration: none;
+    border-bottom: 1px solid #333;
+    padding-bottom: 3px;
+    transition: 0.3s;
+}
+/* الفوووووتر */
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    max-width: 1200px;
+    margin-top: 200px;
+    margin-bottom: -300pxpx;;
+    padding: 0 10px;
+    border-top:0.5px solid #e6d8d6; 
+}
+
+.footer-column {
+    flex: 1;
+    text-align: center;
+}
+
+/* تنسيق العناوين الجانبية */
+.side-content h4 {
+    font-family: 'Playfair Display', serif; /* خط سيريف فخم */
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 25px;
+}
+
+.side-content p {
+    font-size: 14px;
+    color: #777;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+/* تنسيق الجزء الأوسط */
+.middle-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 25px;
+}
+
+.f-logo img {
+    height: 80px; /* حجم اللوجو الدائري */
+    margin-bottom: 10px;
+}
+
+.f-nav {
+    display: flex;
+    gap: 20px;
+}
+
+.f-nav a {
+    text-decoration: none;
+    color: #555;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    transition: 0.3s;
+}
+
+.f-nav a:hover {
+    color: #ec7a63;
+}
+
+/* تنسيق أيقونات السوشيال ميديا الدائرية */
+.f-socials {
+    display: flex;
+    gap: 15px;
+}
+
+.f-socials a {
+    width: 40px;
+    height: 40px;
+    border: 1px solid #ddd;
+    border-radius: 50%; /* جعلها دائرية */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #333;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.f-socials a:hover {
+    background-color: #333;
+    color: #fff;
+    border-color: #333;
+}
+
+/* تنسيق ساعات العمل */
+.hours-group {
+    margin-bottom: 15px;
+}
+
+
+/* للتوافق مع الموبايل: يرجعوا تحت بعض فقط في الشاشات الصغيرة */
+@media (max-width: 768px) {
+    .pdf-menu-grid {
+        grid-template-columns: 1fr;
+    }
+}
+.story-section {
+    background-color: #fdf1ed;
+    padding: 120px 0;
+    text-align: center;
+    position: relative;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+}
+
+/* تنسيق الصورة كـ برواز فيديو */
+.video-container {
+    width: 60%; /* حجم الصورة بالنسبة للشاشة */
+    max-width: 900px;
+    margin-bottom: 60px;
+}
+
+.video-overlay {
+    position: relative;
+    width: 100%;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+}
+
+.video-overlay img {
+    width: 100%;
+    display: block;
+}
+
+/* زر التشغيل الزجاجي */
+.play-button-glass {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 70px;
+    height: 70px;
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid #fff;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    backdrop-filter: blur(5px);
+}
+
+/* تنسيق النصوص */
+.story-text-wrapper {
+    max-width: 680px; /* النص لا يفرش بعرض الشاشة */
+    padding: 0 20px;
+}
+
+.title-serif {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    font-weight: 400;
+}
+
+.tagline-bold {
+    font-size: 15px;
+    font-weight: 600;
+    margin-bottom: 35px;
+}
+
+.description-text p {
+    font-size: 14px;
+    line-height: 1.9; /* تباعد أسطر مريح كما في الصورة */
+    color: #666;
+    margin-bottom: 50px;
+}
+
+/* الزر الأبيض الصغير (MORE ABOUT US) */
+.btn-more-about {
+    background-color: #ffffff;
+    color: #333;
+    text-decoration: none;
+    padding: 15px 40px;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    display: inline-block;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    transition: 0.3s;
+}
+
+.btn-more-about:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+}
+
+/* صور الخلفية */
+.leaf-deco-right {
+    position: absolute;
+    right: -50px;
+    top: 30%;
+    width: 250px;
+    opacity: 0.08;
+}
+
+.flower-deco-left {
+    position: absolute;
+    left: -40px;
+    bottom: 20%;
+    width: 200px;
+    opacity: 0.08;
+}
+/*  */
+.benefits-section {
+    background-color: #fdf1ed; /* نفس درجة الوردي */
+    padding: 18px 0; /* مساحة كبيرة لظهور الكلمة الخلفية */
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+    padding: 0 0 200px 0;
+}
+
+/* الكلمة الخلفية (BENEFITS) */
+.benefits-bg-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -70%); /* رفعها قليلاً للأعلى */
+    font-family: 'Playfair Display', serif;
+    font-size: 16vw; /* حجم يتناسب مع عرض الشاشة */
+    color: #f7d8d8; /* لون وردي أغمق قليلاً من الخلفية ليظهر كعلامة مائية */
+    font-weight: 700;
+    letter-spacing: 10px;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.benefits-wrapper {
+    width: 75%;
+    max-width: 1200px;
+    display: flex;
+    align-items: center; /* توسيط العناصر عمودياً بالنسبة لبعضها */
+    justify-content: space-between;
+    position: relative;
+    z-index: 1;
+}
+
+/* تنسيق الكروت (الصور) */
+.benefit-card {
+    width: 30%;
+    /* height: 100%; */
+    display: flex;
+    flex-direction: column;
+}
+
+/* إزاحة الصورة اليسرى للأسفل */
+.card-left {
+    transform: translateY(150px); 
+}
+
+/* إزاحة الصورة اليمنى للأعلى */
+.card-right {
+    transform: translateY(-0px);
+}
+
+.benefit-card img {
+    width: 100%;
+    height: 200PX;
+    object-fit: cover;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.05); /* ظل ناعم جداً */
+}
+
+.caption {
+    font-size: 11px;
+    color: #a0a0a0;
+    margin-top: 15px;
+    text-align: center;
+    font-style: italic;
+}
+
+/* تنسيق النص في المنتصف */
+.benefit-content {
+    width: 33%;
+    text-align: left;
+    padding: 0 30px;
+    
+    
+}
+
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    letter-spacing: 5px;
+    margin-bottom: 30px;
+    
+    color: #333;
+}
+
+.main-lead {
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    color: #444;
+}
+
+.sub-text p {
+    font-size: 14px;
+    line-height: 2; /* تباعد الأسطر ضروري جداً هنا */
+    color: #777;
+    margin-bottom: 25px;
+}
+/*  */
+/* استدعاء الخطوط الرقيقة من جوجل */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400&family=Montserrat:wght@300;400&display=swap');
+
+.dishes-section {
+    background-color: #ffffff;
+    padding: 120px 0; /* زيادة المسافة فوق وتحت */
+    text-align: center;
+    position: relative;
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* العنوان الرئيسي: يجب أن يكون نحيفاً وبحروف متباعدة */
+.dishes-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 34px; /* حجم هادئ وليس ضخماً */
+    font-weight: 400; /* رقيق */
+    letter-spacing: 6px; /* تباعد حروف واسع جداً كما في الأصل */
+    margin-bottom: 25px;
+    color: #222;
+}
+
+.dishes-header p {
+    font-size: 14px;
+    font-weight: 300;
+    color: #888;
+    letter-spacing: 1px;
+    margin-bottom: 80px; /* مسافة كبيرة قبل الصور */
+}
+
+/* شبكة الصور: نحتاج مسافات أكبر بينها */
+.dishes-grid {
+    display: flex;
+    justify-content: center;
+    gap: 40px; /* زيادة الفراغ بين الأطباق */
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 40px;
+}
+
+.dish-item {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* الصور: يجب أن تكون أطول (Portrait) وليست مربعة */
+.dish-item img {
+    width: 100%;
+    height: 380px; /* جعلها مستطيلة طولية */
+    object-fit: cover;
+    margin-bottom: 30px;
+    transition: 0.4s ease;
+}
+
+/* أسماء الأطباق: رقيقة جداً */
+.dish-item h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 20px;
+    font-weight: 400;
+    color: #333;
+    margin-bottom: 12px;
+}
+
+/* السعر: باهت وصغير */
+.dish-item .price {
+    font-size: 13px;
+    font-weight: 400;
+    color: #999;
+}
+
+/* الزخارف الجانبية (الورقة والوردة) */
+.dish-deco {
+    position: absolute;
+    opacity: 0.15; /* باهتة جداً لتكون خلفية فقط */
+    pointer-events: none;
+}
+.deco-left { left: 5%; top: 40%; width: 120px; }
+.deco-right { right: 5%; top: 15%; width: 100px; }
+/*  */
+/* استيراد خط أنيق مشابه للصورة */
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Roboto:wght@300;400&display=swap');
+
+.booking-section {
+    background-color: #ebf2e9; /* اللون الأخضر الهادئ */
+    width: 100%;               /* لجعل القسم يملأ عرض الصفحة بالكامل */
+    padding: 80px 10%;         /* مسافات داخلية متوازنة */
+    box-sizing: border-box;
+    display: flex;
+    justify-content: center;
+}
+
+.booking-container {
+    max-width: 1200px;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 50px;
+}
+
+.booking-text {
+    flex: 1;
+}
+
+.booking-text h2 {
+    font-family: 'Playfair Display', serif; /* خط السيريف الفخم */
+    font-size: 38px;
+    color: #333;
+    margin: 0 0 20px 0;
+    line-height: 1.3;
+    font-weight: 400;
+}
+
+.booking-text p {
+    font-family: 'Roboto', sans-serif;
+    font-size: 18px;
+    color: #666;
+}
+
+.booking-form {
+    flex: 1;
+    max-width: 450px;
+}
+
+.input-field {
+    margin-bottom: 30px;
+    border: none;
+}
+
+.input-field label {
+    display: block;
+    font-size: 14px;
+    color: #999;
+    margin-bottom: 5px;
+}
+
+.input-field input {
+    width: 100%;
+    border: none;
+    border-bottom: 1.5px solid #333; /* الخط السفلي النحيف */
+    background: transparent;
+    padding: 10px 0;
+    outline: none;
+}
+
+.send-button {
+    width: 100%;
+    margin-top: 30px;
+    background-color: white;
+    color: black;
+    border: none;
+    padding: 15px;
+    font-family: 'Roboto', sans-serif;
+    letter-spacing: 2px;
+    font-weight: bold;
+    cursor: pointer;
+    box-shadow: 0 10px 5px rgba(0,0,0,0.05) inset;
+    transition:all 0.3s ease-in-out;
+}
+
+.send-button:hover {
+    background-color:  #d6dfd3;;
+}
+
+/* للموبايل */
+@media (max-width: 768px) {
+    .booking-container {
+        flex-direction: column;
+        text-align: center;
+    }
+    .booking-text h2 { font-size: 28px; }
+}
+
+/* --- إعدادات المنيو والـ Responsive الكاملة --- */
+
+/* 1. نظام المنيو الجانبي */
+.menu-toggle {
+    display: none;
+    flex-direction: column;
+    cursor: pointer;
+    gap: 5px;
+    z-index: 1100;
+}
+.menu-toggle span {
+    width: 25px; height: 2px; background-color: #333; transition: 0.3s;
+}
+.mobile-only { display: none; }
+
+@media (max-width: 992px) {
+    /* Header */
+    .menu-toggle { display: flex; }
+    .hide-mobile { display: none; }
+    .mobile-only { display: block; }
+    .nav-container { justify-content: space-between; padding: 0 20px; gap: 0; }
+    
+    .nav-menu {
+        position: fixed; right: -100%; top: 0; height: 100vh; width: 250px;
+        background: #fef3f2; flex-direction: column; align-items: center;
+        justify-content: center; transition: 0.5s; z-index: 1000; 
+    }
+    
+    .nav-menu.active { right: -10px;height: 110vh;width: 105vw; 
+   }
+    .nav-menu a { font-size: 18px; }
+
+    /* Hero Section */
+    .hero-box { width: 95%; padding: 40px 15px; }
+    .hero-content h1 { font-size: 40px; letter-spacing: 5px; }
+    .leaf-icon, .flower-icon { width: 50px; }
+
+    /* Specials Section */
+    .specials-content { flex-direction: column; align-items: center; text-align: center; }
+    .item-header { justify-content: center; }
+    .item-dots { display: none; }
+    .specials-image { width: 100%; order: -1; }
+
+    /* PDF Menu Grid */
+    .pdf-menu-grid { grid-template-columns: repeat(2, 1fr); gap: 15px; }
+
+    /* Story Section */
+    .video-container { width: 90%; }
+    .story-text-wrapper { width: 100%; }
+
+    /* Benefits Section */
+    .benefits-wrapper { flex-direction: column; width: 95%; }
+    .benefit-card { width: 90% !important; transform: none !important; margin-bottom: 30px; }
+    .benefit-content { width: 100%; text-align: center; padding: 20px 0; }
+    .benefits-bg-text { font-size: 20vw; top: 30%; }
+
+    /* Dishes Section */
+    .dishes-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 15px; padding: 0 15px; }
+    .dish-item img { height: 250px; }
+
+    /* Booking Section */
+    .booking-container { flex-direction: column; text-align: center; }
+    .booking-form { max-width: 100%; width: 100%; }
+
+    /* Footer */
+    .footer-container { flex-direction: column; align-items: center; gap: 50px; text-align: center; margin-bottom: 20px; }
+}
+
+@media (max-width: 600px) {
+    .pdf-menu-grid { grid-template-columns: 1fr; }
+    .dishes-grid { grid-template-columns: 1fr; }
+    .hero-content h1 { font-size: 30px; letter-spacing: 2px; }
+    .logo-word { font-size: 22px; }
+    .section-title { font-size: 26px; }
+    .footer-container { margin-top: 50px; }
+}
+
+
+/* شكل الـ X عند فتح المنيو */
+.menu-toggle.is-active span:nth-child(1) { transform: rotate(45deg) translate(5px, 5px); }
+.menu-toggle.is-active span:nth-child(2) { opacity: 0; }
+.menu-toggle.is-active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -5px); }
+/* Reservation Modal */
+.modal-overlay { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.6); display: none; justify-content: center; align-items: center; z-index: 1000; }
+.modal-content { background: #fdf1ed; width: 90%; max-width: 500px; padding: 50px; position: relative; text-align: center; }
+.close-modal { position: absolute; top: 20px; right: 20px; font-size: 24px; cursor: pointer; color: #ec7a63; }
+.modal-content h2 { font-family: 'Playfair Display', serif; font-size: 32px; letter-spacing: 5px; margin-bottom: 10px; }
+.modal-content input { width: 100%; background: transparent; border: none; border-bottom: 1px solid #333; margin-bottom: 25px; padding: 10px 0; outline: none; }
+.submit-btn-modal { background-color: #ec7a63; color: white; border: none; padding: 15px 0; width: 100%; cursor: pointer; font-weight: bold; margin-top: 10px; }
+ 
+
+

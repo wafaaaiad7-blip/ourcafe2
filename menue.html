@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>قائمة الطعام - إيكلير كافيه</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="menue.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+    
+<div class="container" id="menu">
+   
+   <header class="main-header">
+      <div class="nav-container">
+        
+        <div class="menu-toggle" id="menuBtn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="nav-menu nav" id="mainNav">
+            
+            <span class="close-icon" id="closeBtn" style="cursor:pointer; font-size:30px; display:none;">&times;</span>
+
+            <a href="menue.html">القائمة</a>
+            <a href="about.html">من نحن</a>
+            <a href="index.html#our-specila">العروض</a>
+            
+            <div class="logo-center">
+                <div class="logo-row">
+                    <span class="logo-word">إكلـ</span>
+                    <div class="logo-icon-circle" 
+             onclick="window.location.href='index.html';" 
+             style="cursor: pointer;">
+             
+            <img src="../media/photo_2025-12-26_17-59-07.jpg" 
+                 style="width: 50px; height: 50px; border-radius: 50%; border: 4px solid #F5DDD6; box-shadow: 0 4px 8px rgba(0,0,0,0.1);" 
+                 alt="Icon">
+              </div>
+                    <span class="logo-word">ـير</span>
+                </div>
+            </div>
+
+            <a href="Subscriptions.html">الباقات</a>
+            <a href="CONTACT.html">اتصل بنا</a>
+            <a href="#" class="reservation-btn">حـجز</a>
+        </div>
+    </div>
+</header>
+
+
+
+
+
+
+    <div class="title">
+        <h1>
+            <i class="fa-brands fa-envira" style="color: #fef3f2;"></i>
+            قائمتنا
+        </h1>
+    </div>
+
+    <div class="menu">
+         <div class="tabs-nav" id="tabsNav">
+            <div class="tab-btn active" data-target="breakfast">الإفطار</div>
+            <div class="tab-btn" data-target="salads">السلطات</div>
+            <div class="tab-btn" data-target="soups">الشوربات</div>
+            <div class="tab-btn" data-target="Sandwiches">الساندوتشات</div>
+            <div class="tab-btn" data-target="Drinks">المشروبات</div>
+            <div class="underline" id="line"></div>
+        </div>
+
+        <div id="breakfast" class="tab-content active">
+            <div class="menu-grid">
+                <div class="item"><span>14$</span><span>_______________________________</span> <span>أمريكا الكلاسيكي</span></div>
+                <div class="item"><span> 17$</span><span>__________________________________</span> <span>أمريكاالمشبع</span></div>
+                <div class="item"><span> 12$</span><span>___________________________________</span> <span>إفطارنباتي</span></div>
+                <div class="item"><span> 10$</span><span>_________________________________</span> <span>بيض فلورنتين</span></div>
+            </div>
+        </div>
+
+        
+     
+         <div id="salads" class="tab-content">
+            <div class="menu-grid">
+                <div class="item"><span> 12$</span><span>________________________________</span> <span>سلطة الحديقة</span></div>
+                <div class="item"><span> 11$</span><span>_________________________________</span> <span> سلطةيونانية</span></div>
+                <div class="item"><span>11$ </span><span>_________________________________</span> <span>سلطة سيزر</span></div>
+                <div class="item"><span>15$ </span><span>________________________________</span> <span>سلطة أنتيباستا</span></div>
+            </div>
+        </div>
+
+
+
+
+        <div id="soups" class="tab-content">
+            
+            <div class="menu-grid">
+                <div class="item"><span>12$</span><span>_________________________________</span> <span>شوربةالخضار</span></div>
+                <div class="item"><span>11$</span><span>__________________________________</span> <span>شوربةالعدس</span></div>
+                <div class="item"><span>13$</span><span>_________________________________</span> <span>شوربةالطماطم</span></div>
+                <div class="item"><span>11$</span><span>__________________________________</span> <span>شوربةالفطر</span></div>
+            </div>
+        </div>
+
+        <div id="Sandwiches" class="tab-content">
+           
+            <div class="menu-grid">
+                <div class="item"><span> 15$</span><span>________________________________</span> <span>ساندوتش كوبانو</span></div>
+                <div class="item"><span> 13$</span><span>________________________________</span> <span>ساندوتش هاواي</span></div>
+                <div class="item"><span>18$ </span><span>_______________________________</span> <span>ساندوتش أفوكادو</span></div>
+                <div class="item"><span> 12$</span><span>________________________________</span> <span>ساندوتش جوبلر</span></div>
+            </div>
+        </div>
+
+        <div id="Drinks" class="tab-content">
+            
+            <div class="menu-grid">
+                <div class="item"><span>4$</span><span>________________________________</span> <span>إسبريسو</span></div>
+                <div class="item"><span>6$</span><span>__________________________________</span> <span>لاتيه</span></div>
+                <div class="item"><span>8$</span><span>_________________________________</span> <span>فرابيه</span></div>
+                <div class="item"><span>7$</span><span>_________________________________</span> <span>سموثي</span></div>
+            </div>
+        </div>
+        <br><br>
+        <div class="menu-btn">
+          <button>تحميل القائمة كاملة</button>
+            <!-- <a href="#" class="reservation-btn">حـجز</a> -->
+
+          <button class="reservation-btn" >احجز طاولة</button>
+        </div>
+    </div>
+
+    <div class="title2">
+          <h1 style="letter-spacing: 5px;">توصيات الشيف</h1>
+          <span>استمتع بأطباقنا الخاصة في قائمة شهر ديسمبر فقط!</span>
+    </div>
+
+    <div class="cards">
+        <div class="img-card">
+             <img src="../media/61b8aac02524e40024c5d9ad_optimized_1400_c1400x1050-0x0.webp">
+             <div class="desc-card">
+                  <p>الإفطار</p>
+                  <h3>كريمة الموز - 12$</h3>
+                  هل أنت من محبي الحلويات؟ وعاء الجبن الكريمي الناعم مع الفواكه والمكسرات سيمنحك بداية حلوة لا تُنسى ليومك.
+                  <p><small>* طبق موسمي</small></p>
+             </div>
+        </div>
+
+        <div class="img-card" style="flex-direction: row-reverse;" >
+             <img src="../media/61bc4be16964550022969e49_optimized_1400_c1400x933-0x0.webp">
+             <div class="desc-card">
+                  <p>الساندوتشات</p>
+                  <h3>بيج بيكون بوي - 15$</h3>
+                  برجر ساخن وضخم مع قطعة لحم بقري وبيكون.. ما الذي قد يكون أفضل؟ مع صلصتنا الخاصة، لن تقاومه!
+                  <p><small>* طبق موسمي</small></p>
+             </div>
+        </div>
+
+        <div class="img-card" >
+             <img src="../media/61b8a3cbb7249f002200984c_optimized_1400_c1400x933-0x0.webp">
+             <div class="desc-card">
+                  <p>المقبلات</p>
+                  <h3>بيلا بروشيتا - 8$</h3>
+                  مجموعة واسعة من البروشيتا على الطراز الإيطالي. اختر ما تحبه: مع السلمون، الأفوكادو، أو التونة.
+                  <p><small>* طبق موسمي</small></p>
+             </div>
+        </div>          
+    </div>
+
+    <div class="footer">
+          <div class="_footer">
+              <h2 style="color:#322f2f;">اتصل بنا</h2>
+               <span>شارع الاستقلال طرابلس</span>
+               <span>ليبيا</span>
+               <br>
+              <span>Eclaircafe@email.com</span>
+              <span>+1 (234) 567 89 00</span>
+          </div>
+
+          <div class="_footer" style="gap: 40px;" >
+            <!-- <img src="../media/logo.png" style="width: 80px;height: 80px;"> -->
+            <img src="../media/photo_2025-12-26_17-59-07.jpg" style="width: 100px;height: 100px; border-radius: 50% ; border: 4px solid #F5DDD6 ;box-shadow: 0 4px 8px rgba(0,0,0,0.1);"alt="Icon">
+            <div class="footer-hamburger" id="footer-hamburger">
+                    <span></span><span></span><span></span>
+                </div>
+                <div class="_footer-nav" id="footer-nav">
+                    <a href="menue.html">القائمة</a>
+                    <a href="about.html">من نحن</a>
+                    <a href="../pages/index.html#our-specila">العروض</a>
+                    <a href="../pages/Subscriptions.html">الباقات</a>
+                    <a href="CONTACT.html">اتصل بنا</a>
+                    
+                    <a href="#" class="reservation-btn">الحجز</a>
+                </div>
+
+
+            
+
+            <div class="_footer-nav _footer-s">
+               <a href="https://www.facebook.com/eclaircafe" target="_blank"> <i class="fab fa-facebook-f"></i></a>
+                <a href="https://www.instagram.com/eclaircafe" target="_blank"><i class="fab fa-instagram"></i></a>
+                <a href="https://www.twitter.com/eclaircafe" target="_blank"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.youtube.com/@eclaircafe" target="_blank"><i class="fab fa-youtube"></i></a>
+            </div>
+          </div>
+          
+          <div class="_footer">
+              <h2 style="color:#322f2f;">ساعات العمل</h2>
+               <span>الاثنين - الجمعة:</span>
+               <span>08:00 - 22:00</span>
+               <br>
+              <span>السبت - الأحد:</span>
+              <span>10:00 - 16:00</span>
+          </div>
+          <hr>
+    </div>
+</div>
+
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal-content">
+            <span class="close-modal" id="closeModal">&times;</span>
+            <h2>حجز طاولة</h2>
+            <p>احجز مكانك المفضل الآن!</p>
+            <form>
+                <input type="text" placeholder="الاسم*" required>
+                <input type="text" placeholder="رقم الهاتف*" required>
+                <input type="number" placeholder="عدد الأشخاص" required>
+                <input type="text" placeholder="الوقت المفضل" required>
+                <input type="date">
+                <button type="submit" class="submit-btn-modal">إرسال الطلب</button>
+            </form>
+        </div>
+    </div>
+<script>
+    
+    
+        // فتح وإغلاق نافذة الحجز
+        const openButtons = document.querySelectorAll('.reservation-btn');
+        const closeModalBtn = document.getElementById('closeModal');
+        const overlay = document.getElementById('modalOverlay');
+
+        openButtons.forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                overlay.style.display = 'flex';
+            });
+        });
+
+        closeModalBtn.addEventListener('click', () => overlay.style.display = 'none');
+        window.addEventListener('click', (e) => { 
+            if(e.target == overlay) overlay.style.display = 'none'; 
+        });
+
+    const btns = document.querySelectorAll('.tab-btn');
+    const contents = document.querySelectorAll('.tab-content');
+    const line = document.getElementById('line');
+
+    function updateTab(targetBtn) {
+        line.style.width = targetBtn.offsetWidth + "px";
+        line.style.left = targetBtn.offsetLeft + "px";
+
+        btns.forEach(b => b.classList.remove('active'));
+        targetBtn.classList.add('active');
+
+        const targetId = targetBtn.getAttribute('data-target');
+        contents.forEach(content => {
+            content.classList.remove('active');
+            if(content.id === targetId) {
+                content.classList.add('active');
+            }
+        });
+    }
+
+    btns.forEach(btn => {
+        btn.addEventListener('click', () => updateTab(btn));
+    });
+
+    window.onload = () => updateTab(document.querySelector('.tab-btn.active'));
+     // منيو الموبايل السفلي (Footer)
+        const footerBtn = document.getElementById('footer-hamburger');
+        const footerNav = document.getElementById('footer-nav');
+
+        footerBtn.addEventListener('click', () => {
+            footerBtn.classList.toggle('active');
+            footerNav.classList.toggle('show');
+        });
+</script>
+
+
+
+
+
+
+</body>
+</html>
